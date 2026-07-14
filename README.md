@@ -88,6 +88,7 @@ I work end-to-end: understand the process, design the workflow, build it, then d
 ---
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=M-Hegab&show_icons=true&hide_border=true&theme=default&count_private=true" height="150" alt="GitHub stats">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=M-Hegab&layout=compact&hide_border=true&theme=default&langs_count=8" height="150" alt="Top languages">
+  <i>Most of my production work lives in private repositories — happy to walk through any of it.</i><br>
+  <a href="https://mohamedhegab.netlify.app">mohamedhegab.netlify.app</a> ·
+  <a href="mailto:mohamedtamerhegab5@gmail.com">mohamedtamerhegab5@gmail.com</a>
 </p>
